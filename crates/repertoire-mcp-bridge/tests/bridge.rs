@@ -39,7 +39,8 @@ fn stage_request(arguments: Json) -> ToolRequest {
 
 #[test]
 fn the_surface_is_the_five_tools_and_their_names_are_unique() {
-    let names: Vec<&str> = repertoire_mcp_bridge::TOOLS.iter().map(|t| t.name).collect();
+    let tools = repertoire_mcp_bridge::TOOLS;
+    let names: Vec<&str> = tools.iter().map(|t| t.name).collect();
     assert_eq!(
         names,
         vec![

@@ -1,0 +1,11 @@
+[package]
+name = "repertoire-mcp-bridge"
+description = "REPERTOIRE L1: the MCP bridge - the director tool surface, its schemas, and its refusals."
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+repository.workspace = true
+authors.workspace = true
+
+[dependencies]
+repertoire-json = { workspace = true }

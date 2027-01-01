@@ -1,0 +1,13 @@
+[package]
+name = "repertoire-quorum"
+description = "REPERTOIRE L1: the quorum cells - weighted votes that know when they are settled."
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+repository.workspace = true
+authors.workspace = true
+
+[dependencies]
+
+[dev-dependencies]
+qthe = "2.0.0"

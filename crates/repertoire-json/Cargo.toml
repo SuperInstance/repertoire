@@ -1,0 +1,10 @@
+[package]
+name = "repertoire-json"
+description = "A strict, dependency-free JSON reader and writer for the REPERTOIRE L1 core."
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+repository.workspace = true
+authors.workspace = true
+
+[dependencies]

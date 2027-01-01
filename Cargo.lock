@@ -9,58 +9,58 @@ source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "0c0022984df1b61eaf68940e5cd0101f0f484b6087bffa75b8598e0591163d61"
 
 [[package]]
-name = "repertory-digest"
+name = "repertoire-digest"
 version = "0.1.0"
 
 [[package]]
-name = "repertory-director-loop"
+name = "repertoire-director-loop"
 version = "0.1.0"
 
 [[package]]
-name = "repertory-exocortex"
+name = "repertoire-exocortex"
 version = "0.1.0"
 dependencies = [
- "repertory-digest",
- "repertory-json",
+ "repertoire-digest",
+ "repertoire-json",
 ]
 
 [[package]]
-name = "repertory-json"
+name = "repertoire-json"
 version = "0.1.0"
 
 [[package]]
-name = "repertory-mcp-bridge"
+name = "repertoire-mcp-bridge"
 version = "0.1.0"
 dependencies = [
- "repertory-json",
+ "repertoire-json",
 ]
 
 [[package]]
-name = "repertory-playbill"
+name = "repertoire-playbill"
 version = "0.1.0"
 
 [[package]]
-name = "repertory-props"
+name = "repertoire-props"
 version = "0.1.0"
 dependencies = [
- "repertory-playbill",
+ "repertoire-playbill",
 ]
 
 [[package]]
-name = "repertory-quorum"
+name = "repertoire-quorum"
 version = "0.1.0"
 dependencies = [
  "qthe",
 ]
 
 [[package]]
-name = "repertory-stage-manager"
+name = "repertoire-stage-manager"
 version = "0.1.0"
 dependencies = [
- "repertory-digest",
- "repertory-json",
+ "repertoire-digest",
+ "repertoire-json",
 ]
 
 [[package]]
-name = "repertory-wardrobe"
+name = "repertoire-wardrobe"
 version = "0.1.0"

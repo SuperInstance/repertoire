@@ -1,0 +1,12 @@
+[package]
+name = "repertoire-exocortex"
+description = "REPERTOIRE L1: the exocortex - the deadband and yaw time, the EARNED record, and the ExoJ index."
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+repository.workspace = true
+authors.workspace = true
+
+[dependencies]
+repertoire-json = { workspace = true }
+repertoire-digest = { workspace = true }

@@ -1,0 +1,11 @@
+[package]
+name = "repertory-props"
+description = "REPERTORY L1: the props - equipment harnesses, fuel, and the verification of a scene."
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+repository.workspace = true
+authors.workspace = true
+
+[dependencies]
+repertory-playbill = { workspace = true }

@@ -1,0 +1,10 @@
+[package]
+name = "repertoire-wardrobe"
+description = "REPERTOIRE L1: the wardrobe - LoRA residency, the eviction order, and the LRU policy."
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+repository.workspace = true
+authors.workspace = true
+
+[dependencies]

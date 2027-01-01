@@ -1,6 +1,6 @@
-# REPERTORY L1
+# REPERTOIRE L1
 
-The deterministic core of REPERTORY, the SuperInstance swarm runtime for
+The deterministic core of REPERTOIRE, the SuperInstance swarm runtime for
 Jetson AGX Thor.
 
 The architecture guide puts eight modules at L1: the playbill, the wardrobe,
@@ -18,17 +18,17 @@ nothing else. `tools/check_zero_deps.py` holds the law, and CI runs it.
 
 | Crate | The module | What it decides |
 |---|---|---|
-| `repertory-playbill` | playbill | the role manifest: what it may, and what it may not |
-| `repertory-wardrobe` | wardrobe | which costume goes out when the rack is full |
-| `repertory-director-loop` | director_loop | who plays, and what is sent to the model server |
-| `repertory-stage-manager` | stage_manager | the tape: the chain rules and the rewind |
-| `repertory-props` | props | whether a scene's work verified |
-| `repertory-quorum` | quorum | whether the vote is settled |
-| `repertory-exocortex` | exocortex | whether the house plays the scene by itself |
-| `repertory-mcp-bridge` | mcp_bridge | what the director may ask for |
+| `repertoire-playbill` | playbill | the role manifest: what it may, and what it may not |
+| `repertoire-wardrobe` | wardrobe | which costume goes out when the rack is full |
+| `repertoire-director-loop` | director_loop | who plays, and what is sent to the model server |
+| `repertoire-stage-manager` | stage_manager | the tape: the chain rules and the rewind |
+| `repertoire-props` | props | whether a scene's work verified |
+| `repertoire-quorum` | quorum | whether the vote is settled |
+| `repertoire-exocortex` | exocortex | whether the house plays the scene by itself |
+| `repertoire-mcp-bridge` | mcp_bridge | what the director may ask for |
 
-Two crates carry what the eight share: `repertory-json` (a strict JSON
-reader and writer, because there is no serde here) and `repertory-digest`
+Two crates carry what the eight share: `repertoire-json` (a strict JSON
+reader and writer, because there is no serde here) and `repertoire-digest`
 (the one hash, because two modules needed the same one).
 
 ## The rules this workspace keeps

@@ -1,26 +1,26 @@
 [workspace]
 resolver = "2"
 members = [
-    "crates/repertory-json",
-    "crates/repertory-playbill",
-    "crates/repertory-wardrobe",
-    "crates/repertory-director-loop",
-    "crates/repertory-stage-manager",
-    "crates/repertory-props",
-    "crates/repertory-digest",
-    "crates/repertory-quorum",
-    "crates/repertory-exocortex",
-    "crates/repertory-mcp-bridge",
+    "crates/repertoire-json",
+    "crates/repertoire-playbill",
+    "crates/repertoire-wardrobe",
+    "crates/repertoire-director-loop",
+    "crates/repertoire-stage-manager",
+    "crates/repertoire-props",
+    "crates/repertoire-digest",
+    "crates/repertoire-quorum",
+    "crates/repertoire-exocortex",
+    "crates/repertoire-mcp-bridge",
 ]
 
 [workspace.package]
 version = "0.1.0"
 edition = "2021"
 license = "MIT"
-repository = "https://github.com/SuperInstance/repertory-rs"
+repository = "https://github.com/SuperInstance/repertoire"
 authors = ["SuperInstance"]
 
 [workspace.dependencies]
-repertory-json = { path = "crates/repertory-json" }
-repertory-playbill = { path = "crates/repertory-playbill" }
-repertory-digest = { path = "crates/repertory-digest" }
+repertoire-json = { path = "crates/repertoire-json" }
+repertoire-playbill = { path = "crates/repertoire-playbill" }
+repertoire-digest = { path = "crates/repertoire-digest" }

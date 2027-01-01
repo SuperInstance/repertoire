@@ -1,0 +1,10 @@
+[package]
+name = "repertoire-director-loop"
+description = "REPERTOIRE L1: the director loop - fan-out, Boltzmann casting, and the auto route."
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+repository.workspace = true
+authors.workspace = true
+
+[dependencies]

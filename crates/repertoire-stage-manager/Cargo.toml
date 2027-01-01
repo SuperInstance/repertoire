@@ -1,0 +1,12 @@
+[package]
+name = "repertoire-stage-manager"
+description = "REPERTOIRE L1: the stage manager - the git tape, its chain rules, and rewind."
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+repository.workspace = true
+authors.workspace = true
+
+[dependencies]
+repertoire-json = { workspace = true }
+repertoire-digest = { workspace = true }
